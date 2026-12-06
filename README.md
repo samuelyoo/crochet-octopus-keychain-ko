@@ -22,9 +22,9 @@
 
 ## 머리 13단
 
-매 단을 **사슬 1코**로 시작하고, 첫 짧은뜨기에 단수링을 걸어요. 마지막에는 표시한 첫 코에 빼뜨기해요. 단 끝의 코 수를 셀 때는 기둥사슬과 빼뜨기를 건너뛰어요. [첫 코 표시 02:00](https://www.youtube.com/watch?v=5LiAAX4raeY&t=120s) · [단 닫기 05:00](https://www.youtube.com/watch?v=5LiAAX4raeY&t=300s)
+매 단을 **사슬 1코**로 시작하고, 그 단에서 처음 완성한 코에 단수링을 걸어요. 13단이라면 첫 줄이기를 마친 자리가 첫 코예요. 마지막에는 표시한 첫 코에 빼뜨기해요. 단 끝의 코 수를 셀 때는 기둥사슬과 빼뜨기를 건너뛰어요. [첫 코 표시 02:00](https://www.youtube.com/watch?v=5LiAAX4raeY&t=120s) · [단 닫기 05:00](https://www.youtube.com/watch?v=5LiAAX4raeY&t=300s)
 
-| 단 · 영상 | 이렇게 떠요 | 끝 코 수 |
+| 단 · 영상 | 이렇게 떠요 | 코 수 |
 | --- | --- | ---: |
 | [1단 01:44](https://www.youtube.com/watch?v=5LiAAX4raeY&t=104s) | 매직링 안에 짧은뜨기 6코. 꼬리실을 당겨 가운데를 닫아요. | 6 |
 | [2단 03:24](https://www.youtube.com/watch?v=5LiAAX4raeY&t=204s) | 모든 코에 늘리기를 한 번씩 해요. | 12 |
